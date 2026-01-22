@@ -34,16 +34,6 @@ export default async function ProductDetail({ params}){
                             </p>
                         </div>
 
-
-                        <div className='mb-8 flex items-center gap-4'>
-                            <div className='flex gap-1'>
-                                {[...Array(5)].map((_, i) => (
-                                    <span key={i} className='text-yellow-400'>★</span>
-                                ))}
-                            </div>
-                            <span className='text-sm text-gray-600'>(128 reviews)</span>
-                        </div>
-
                         <div className='flex gap-4'>
                             <button className='flex-1 bg-gray-900 text-white font-medium py-4 rounded hover:bg-gray-800 transition'>
                                 Add to Cart
