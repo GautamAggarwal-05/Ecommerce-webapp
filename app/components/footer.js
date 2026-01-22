@@ -2,10 +2,10 @@ export default function Footer() {
     return (
         <footer className='bg-black text-gray-300 py-16'>
             <div className='max-w-7xl mx-auto px-6 lg:px-8'>
-                {/* Main Footer Content */}
+
                 <div className='grid grid-cols-1 md:grid-cols-4 gap-12 mb-12'>
                     <div>
-                        <h3 className='text-white font-bold mb-4 text-lg'>LuxeShop</h3>
+                        <h3 className='text-white font-bold mb-4 text-lg'>ShopHub</h3>
                         <p className='text-sm leading-relaxed'>Your destination for premium, luxury handbags and exclusive fashion collections.</p>
                     </div>
                     <div>
@@ -37,9 +37,8 @@ export default function Footer() {
                     </div>
                 </div>
 
-                {/* Divider */}
                 <div className='border-t border-gray-800 pt-8'>
-                    <p className='text-center text-sm'>© 2024 LuxeShop. All rights reserved.</p>
+                    <p className='text-center text-sm'>© 2026 ShopHub. All rights reserved.</p>
                 </div>
             </div>
         </footer>

@@ -12,7 +12,6 @@ export default function PageLayout() {
 
                 <div className='absolute inset-0 bg-black/40'></div>
 
-                {/* Content */}
                 <div className='absolute inset-0 flex flex-col items-center justify-center text-center z-10 px-6'>
                     <h1 className='text-6xl md:text-7xl font-bold text-white mb-6'>Welcome</h1>
                     <p className='text-2xl md:text-3xl text-gray-100 mb-8'>Get the Best Products at Amazing Prices</p>

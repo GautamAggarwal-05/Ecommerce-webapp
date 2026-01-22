@@ -7,13 +7,12 @@ export default async function  Page() {
     return (
         <>
             <div className='max-w-7xl mx-auto px-6 lg:px-8 py-12 mt-4'>
-                {/* Header */}
+ 
                 <div className='mb-12'>
                     <h1 className='text-5xl font-bold text-gray-900 mb-4 text-center'>All Products</h1>
                     <p className='text-lg text-gray-600 ml-5'>Browse our exclusive collection of premium items</p>
                 </div>
 
-                {/* Filters and Sorting */}
                 <div className='mb-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 bg-gray-50 p-6 rounded-lg'>
                     <div className='flex gap-4 flex-wrap'>
                         <button className='px-4 py-2 border border-gray-300 rounded text-sm font-medium hover:bg-white transition'>
