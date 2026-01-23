@@ -1,18 +1,14 @@
 [
   {
-    "id": 1,
-    "title": "Laptop",
-    "description": "The HP Pavilion 15 is a sleek, everyday laptop with a vibrant display and reliable performance for work, study, and entertainment. It offers fast boot times, solid battery life, and a comfortable keyboard in a lightweight design.\r\n",
-    "price": "50000",
-    "category": "Electronics",
-    "image": "https://images.unsplash.com/photo-1618424181497-157f25b6ddd5?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bGFwdG9wJTIwY29tcHV0ZXJ8ZW58MHx8MHx8fDA%3D"
-  },
-  {
-    "id": 2,
-    "title": "uno",
-    "description": "worst game",
+    "id": 1001,
+    "title": "Uno cards",
+    "description": "Play with friends",
     "price": "100",
-    "category": "Game",
-    "image": "hdueibdke"
+    "category": "Card Game",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRqrokxmQQMe5TWmKqgAt-AqRWAd564xR2QQ&s",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    }
   }
 ]

@@ -15,7 +15,7 @@ export default async function Page() {
                     <h1 className='text-5xl font-bold text-gray-900 mb-4 text-center'>All Products</h1>
                     <p className='text-lg text-gray-600 ml-5'>Browse our exclusive collection of premium items</p>
                 </div>
-                <ProductCards data={data} />
+                <ProductCards data={data}/>
             </div>
         </>
     );
