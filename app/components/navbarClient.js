@@ -25,7 +25,7 @@ export default function NavbarClient({session}) {
 
                         <li><Link href="/" className='text-gray-700 font-medium hover:text-gray-900 transition'>Home</Link></li>
                         <li><Link href="/products" className='text-gray-700 font-medium hover:text-gray-900 transition'>Products</Link></li>
-                        <li>{session?.user?.image ? (<div className='flex items-center'>
+                        <li>{session?.user?.image ? (<div className='flex items-center gap-4'>
                             <Link href="/api/auth/signout"><img src={session.user.image} alt="User" className="w-6 h-6 rounded-full mr-2 block object-cover" /></Link> 
                             <Link href="/admin/add-products" className='text-gray-700 font-medium hover:text-gray-900 transition'>admin</Link> 
                         </div>)

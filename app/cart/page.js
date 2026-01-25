@@ -30,47 +30,61 @@ export default function CartPage() {
       <div className="space-y-6">
         {cartItems.map((item) => (
           <div
-            key={item.id}
-            className="flex justify-between items-center border rounded-xl p-4 shadow-sm hover:shadow-md transition"
-          >
+          key={item.id}
+          className="flex justify-between items-center border rounded-xl p-4 bg-white shadow-sm hover:shadow-md transition"
+          > 
+          <div className="flex gap-4 items-center w-full">
+            <img
+              src={item.image}
+              alt={item.title}
+              className="w-24 h-24 object-contain border rounded-lg"
+            />
 
-            <div className="flex gap-4 items-center">
-              <img
-                src={item.image}
-                alt={item.title}
-                className="w-24 h-24 object-contain border rounded-lg"
-              />
+            <div className="flex-1">
+              <h2 className="font-medium text-lg text-gray-800">
+                {item.title}
+              </h2>
 
-              <div>
-                <h2 className="font-semibold text-lg">{item.title}</h2>
-                <p className="text-gray-600">₹ {item.price}</p>
-                <p className="text-sm text-gray-500">
-                  Quantity: {item.quantity}
-                </p>
+              <p className="text-gray-500 text-sm mt-1">
+                ₹ {item.price}
+              </p>
 
-                <div className="mt-3 flex gap-2">
-                  <button
-                    onClick={() => addToCart(item)}
-                    className="px-3 py-1 bg-green-500 text-white rounded hover:bg-green-600"
-                  >
-                    +
-                  </button>
+              <div className="mt-4 flex items-center gap-6">
+                <div className="flex items-center border rounded-md overflow-hidden">
                   <button
                     onClick={() => decreaseQuantity(item.id)}
-                    className="px-3 py-1 bg-yellow-500 text-white rounded hover:bg-yellow-600"
+                    className="px-3 py-1 text-gray-600 hover:bg-gray-100 text-lg"
                   >
                     −
                   </button>
+
+                  <span className="px-4 py-1 text-sm font-medium border-x bg-gray-50">
+                    {item.quantity}
+                  </span>
+
                   <button
-                    onClick={() => removeFromCart(item.id)}
-                    className="px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600"
+                    onClick={() => addToCart(item)}
+                    className="px-3 py-1 text-gray-600 hover:bg-gray-100 text-lg"
                   >
-                    Remove
+                    +
                   </button>
                 </div>
+
+                <button
+                  onClick={() => removeFromCart(item.id)}
+                  className="text-sm text-gray-500 hover:text-red-600 transition"
+                >
+                  Remove
+                </button>
               </div>
             </div>
+
+            <div className="text-right font-medium text-gray-800">
+              ₹ {Math.floor(item.price * item.quantity)}
+            </div>
           </div>
+        </div>
+
         ))}
       </div>
 
